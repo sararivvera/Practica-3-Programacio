@@ -7,4 +7,14 @@ public class Altres extends Pacient{
         super(nom, edat, alergiaMedicament);
         this.explicacioPacient = explicacioPacient;
     }
+
+    public String getexplicacioPacient(){
+        return this.explicacioPacient;
+    }
+
+    @Override
+    public Pacient copia() {
+        return new Altres (this.getNom(), this.getEdat(), this.getAlergiaMedicament(), this.getexplicacioPacient());
+    }
+}
 }
