@@ -1,3 +1,4 @@
+package Categories;
 public abstract class Pacient  {
 
     private String codi;
@@ -72,6 +73,8 @@ public abstract class Pacient  {
                 + " | Al·lèrgia: " + (alergiaMedicament ? "Si" : "No")
                 + " | Urgència: " + estatUrgencia;
     }
+
+    //FER METODE ABSTRACTE COPIA PERQUE NO CALGUI DISCRIMINAR QUINA CLASE DE FILL ES PER GUARDAR LA INFORMACIO DE LA CATEGORIA
 
 }
 
