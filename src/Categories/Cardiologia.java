@@ -12,7 +12,6 @@ public class Cardiologia extends Pacient {
         protected double calcularPuntsExtra() {
         return (minutsSimptomes / 5) * 0.1;
     }
-
     
     public String getEspecialitat() {
         return "cardiologia";
@@ -25,4 +24,11 @@ public class Cardiologia extends Pacient {
     public String toString() {
         return super.toString() + " | Minuts símptomes: " + minutsSimptomes;
     }
+
+    @Override
+    public Pacient copia() {
+        return new Cardiologia (this.getNom(), this.getEdat(), this.getAlergiaMedicament(), this.getminIniciSimptomes());
+    }
 }
+
+
