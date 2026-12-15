@@ -8,7 +8,7 @@ import java.io.ObjectOutputStream;
 import java.io.PrintWriter;
 import java.util.Scanner;
 import Categories.*;
-
+import Excepcions.*;
 public class UsaLlistaPacients {
 
     private static final String FITXER = "pacients_tractament.txt";

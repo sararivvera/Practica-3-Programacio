@@ -1,6 +1,7 @@
 package Categories;
 
 import java.io.Serializable;
+import Excepcions.*;
 
 public class LlistaPacients implements Serializable {
     private int numPacients;
