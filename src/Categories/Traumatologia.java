@@ -18,23 +18,22 @@ public class Traumatologia extends Pacient{
     public String getzonaLesionada(){
         return this.zonaLesionada;
     }
+    @Override
+    public Pacient copia() {
+        return new Traumatologia (this.getCodi(), this.getNom(), this.getEdat(), this.getAlergiaMedicament(), this.getzonaLesionada());
+    }
+
+    @Override
+    public String getEspecialitat() {
+        return "traumatologia";
+    }
 
     public int getDiesDesDeLesio() {
         return diesDesDeLesio;
     }
-    
-    @Override 
-    public String getEspecialitat() {
-        return "Traumatologia";
-    }
-    
-    @Override
-    public String toString() {
-        return super.toString() + " | Traumatologia: Zona lesionada: " + zonaLesionada + ", Dies des de la lesió: " + diesDesDeLesio;
-    }
 
     @Override
-    public Pacient copia() {
-        return new Traumatologia (this.getCodi(), this.getNom(), this.getEdat(), this.getAlergiaMedicament(), this.getzonaLesionada());
+    public String toString() {
+        return super.toString() + " | Dies des de la lesió: " + diesDesDeLesio + " | Zona lesió: " + zonaLesionada;
     }
 }
